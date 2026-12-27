@@ -1,0 +1,49 @@
+:root {
+  color-scheme: dark;
+
+  /* Color */
+  --color-bg: #161616;
+  --color-surface-hover: #242423; /* solo hover de filas de proyectos */
+  --color-line: #2c2c2c;
+  --color-text: #e4e2dd;
+  --color-text-body: #c0bdb6; /* descripciones, entre título y metadatos */
+  --color-text-muted: #9a9790;
+  --color-accent: #7ec98b; /* estados activos, enlaces, menú activo, índice en hover y foco */
+
+  /* Tipografía */
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace; /* fechas, estados, índices, stack, ficha y código */
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.5rem;
+  --text-display: 2.75rem;
+  --text-code: 6rem; /* número de la página 404 */
+  --text-mono: 0.8125rem;
+  --text-mono-sm: 0.75rem;
+
+  /* Espacio y medidas */
+  --space-1: 0.5rem;
+  --space-2: 1rem;
+  --space-3: 1.5rem;
+  --space-4: 2.5rem;
+  --space-5: 4rem;
+  --sidebar-width: 320px;
+  --content-width: 42rem;
+  --text-width: 33rem;
+  --facts-width: 22rem;
+  --line: 1px solid var(--color-line);
+}
+
+@media print {
+  :root {
+    color-scheme: light;
+    --color-bg: #ffffff;
+    --color-surface-hover: #ffffff;
+    --color-line: #bbbbbb;
+    --color-text: #111111;
+    --color-text-body: #222222;
+    --color-text-muted: #444444;
+    --color-accent: #111111;
+  }
+}
