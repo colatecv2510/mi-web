@@ -214,7 +214,7 @@ summary:hover .project-index, summary:focus-visible .project-index, summary:hove
 .code code { font: inherit; }
 
 .diagram { padding: var(--space-3) 0 var(--space-2); border-top: var(--line); }
-.diagram svg { display: block; width: 100%; max-width: 380px; height: auto; }
+.diagram svg { display: block; width: 100%; max-width: 316px; height: auto; }
 .diagram-line { fill: none; stroke: var(--color-text-muted); }
 .diagram-text { fill: var(--color-text); font-size: 14px; text-anchor: middle; }
 .diagram-text .diagram-note { fill: var(--color-text-muted); }
@@ -246,7 +246,7 @@ summary:hover .project-index, summary:focus-visible .project-index, summary:hove
   border-bottom: var(--line);
 }
 
-.contact-mail { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 var(--space-3); }
+.contact-mail { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 var(--space-1); } /* hueco justo para que "Copiado" no salte de línea */
 .contact-links { display: flex; flex-wrap: wrap; gap: 0 var(--space-3); }
 #contacto .rows > div:last-child { border-bottom: 0; } /* la línea la pone el pie */
 #contacto dd { color: var(--color-text-body); }
@@ -315,6 +315,7 @@ a:hover .arrow-back { transform: translateX(-2px); }
   .nav a { border-bottom: 1px solid transparent; }
   .nav a::before { content: none; }
   .nav a[aria-current] { border-bottom-color: var(--color-accent); }
+  .name { font-size: clamp(2.5rem, 12vw, var(--text-display)); } /* una línea desde 360px */
   .facts { max-width: var(--facts-width); }
   .content { padding: var(--space-4) var(--space-3) 0; }
   .section { max-width: none; scroll-margin-top: var(--space-3); }
