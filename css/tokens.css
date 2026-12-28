@@ -16,6 +16,7 @@
   --text-sm: 0.875rem;
   --text-base: 1rem;
   --text-lg: 1.125rem;
+  --text-featured: 1.3125rem; /* título del proyecto destacado, entre lg y xl */
   --text-xl: 1.5rem;
   --text-display: 2.75rem;
   --text-code: 6rem; /* número de la página 404 */

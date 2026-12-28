@@ -111,19 +111,20 @@ a:hover .arrow { transform: translate(2px, -2px); }
 }
 
 @media (hover: hover) {
-  .project:has(details:not([open]) > summary:hover)::before { background: var(--color-surface-hover); }
+  .project:not(.project-featured):has(details:not([open]) > summary:hover)::before { background: var(--color-surface-hover); }
 }
 
-.project summary {
+.project:where(:not(.project-featured)) summary,
+.project-head {
   display: grid;
   grid-template-columns: 2.5rem minmax(0, 1fr) auto;
   column-gap: var(--space-1);
   align-items: baseline;
   padding: var(--space-3) 0;
   list-style: none;
-  cursor: pointer;
 }
 
+.project summary { cursor: pointer; }
 .project summary::-webkit-details-marker { display: none; }
 .project h3 { font-size: var(--text-lg); letter-spacing: -0.01em; }
 
@@ -145,7 +146,7 @@ a:hover .arrow { transform: translate(2px, -2px); }
 .status.is-active::before { background: currentColor; }
 
 .project-body { grid-column: 2 / -1; margin-top: var(--space-1); }
-.project-body > span { display: block; max-width: var(--text-width); }
+.project-body > * { display: block; max-width: var(--text-width); }
 .project-text, .bio, .project-details dd { color: var(--color-text-body); }
 .project-stack { margin-top: var(--space-2); }
 .project-toggle { margin-top: var(--space-2); font-size: var(--text-sm); transition: color 0.15s; }
@@ -167,6 +168,12 @@ summary:hover .project-index, summary:focus-visible .project-index, summary:hove
 [open] .chevron { transform: rotate(180deg); }
 
 .project-details { padding: 0 0 var(--space-3) 3rem; }
+
+/* Proyecto destacado */
+.project-featured h3 { font-size: var(--text-featured); }
+.project-head { padding-bottom: 0; }
+.project-more > summary { width: fit-content; margin-left: 3rem; padding: var(--space-1) 0 var(--space-3); list-style: none; }
+.project-more .project-toggle { display: block; margin-top: 0; }
 
 .project-details dl > div {
   display: grid;
@@ -203,6 +210,23 @@ summary:hover .project-index, summary:focus-visible .project-index, summary:hove
 .diagram-text { fill: var(--color-text); font-size: 13px; text-anchor: middle; }
 .diagram-text .diagram-note { fill: var(--color-text-muted); font-size: 12px; }
 .diagram figcaption { margin-top: var(--space-2); color: var(--color-text-muted); font-size: var(--text-sm); }
+
+/* Diagrama de red del destacado: horizontal si cabe, vertical si no */
+.netmap { container-type: inline-size; padding: var(--space-3) 0 var(--space-2); }
+.netmap svg { width: 100%; height: auto; }
+.netmap-horizontal { display: none; max-width: 672px; }
+.netmap-vertical { display: block; max-width: 272px; }
+.netmap-flow { fill: none; stroke: var(--color-accent); }
+.netmap-router { fill: none; stroke: var(--color-text-muted); stroke-dasharray: 4 4; }
+.netmap-text { fill: var(--color-text); font-size: 14px; text-anchor: middle; }
+.netmap-text .netmap-note { fill: var(--color-text-muted); font-size: 13px; }
+.netmap-text .netmap-start { text-anchor: start; }
+.netmap-text .netmap-end { text-anchor: end; }
+
+@container (min-width: 640px) {
+  .netmap-horizontal { display: block; }
+  .netmap-vertical { display: none; }
+}
 
 .rows > div {
   display: grid;
@@ -294,7 +318,8 @@ a:hover .arrow-back { transform: translateX(-2px); }
 }
 
 @media (max-width: 559.98px) {
-  .project summary { grid-template-columns: 2rem minmax(0, 1fr); }
+  .project:where(:not(.project-featured)) summary, .project-head { grid-template-columns: 2rem minmax(0, 1fr); }
+  .project-more > summary { margin-left: 2.5rem; }
   .project-meta { grid-column: 2; margin-top: 0.25rem; }
   .project-details { padding-left: 2.5rem; }
   .project-details dl > div { grid-template-columns: 1fr; gap: 0.25rem; }
@@ -311,10 +336,11 @@ a:hover .arrow-back { transform: translateX(-2px); }
   body { font-size: 10pt; }
   .layout { display: block; }
   .sidebar { position: static; display: block; height: auto; padding: 0 0 12pt; border: 0; }
-  .nav, .skip-link, .copy, .arrow, .project-body > .project-toggle { display: none; }
+  .nav, .skip-link, .copy, .arrow, .project-body > .project-toggle, .project-more > summary { display: none; }
   .links { margin-top: 8pt; }
   .content { padding: 0; }
   .section { max-width: none; min-height: 0 !important; padding-bottom: 14pt; }
   .project { break-inside: avoid; }
-  .project summary { padding: 8pt 0; }
+  .project:where(:not(.project-featured)) summary, .project-head { padding: 8pt 0; }
+  .netmap { break-inside: avoid; padding: 0 0 8pt; }
 }

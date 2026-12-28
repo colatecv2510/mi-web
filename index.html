@@ -68,10 +68,82 @@
     <section class="section" id="proyectos" aria-labelledby="t-proyectos">
       <h2 class="section-title" id="t-proyectos">Proyectos</h2>
       <ol>
+        <li class="project project-featured">
+          <div class="project-head">
+            <span class="mono muted project-index" aria-hidden="true">01</span>
+            <h3>Asistente personal y PWA privada</h3>
+            <span class="mono project-meta">
+              <span class="muted">2026</span>
+              <span class="status is-active">En curso</span>
+            </span>
+            <div class="project-body">
+              <p class="project-text">Un asistente propio que uso desde el móvil, cerrado a cualquiera que no tenga permiso.</p>
+              <p class="mono muted project-stack">FastAPI, SQLite, Docker, Cloudflare Tunnel</p>
+            </div>
+          </div>
+          <figure class="netmap">
+              <svg class="netmap-horizontal" viewBox="0 0 672 164" role="img" aria-label="Tu móvil pasa por el control de acceso y por una conexión cifrada hasta el servidor privado. El servidor inicia esa conexión, así que el router no tiene puertos abiertos.">
+                <g class="netmap-flow">
+                    <path d="M132 80.5H160M156 76.5l4 4-4 4M292 80.5H320M316 76.5l4 4-4 4M452 80.5H540M536 76.5l4 4-4 4M606.5 108.5V124.5H386.5V109M382.5 113l4-4 4 4"/>
+                    <rect x="0.5" y="52.5" width="131" height="56"/>
+                    <rect x="160.5" y="52.5" width="131" height="56"/>
+                    <rect x="320.5" y="52.5" width="131" height="56"/>
+                    <rect x="540.5" y="52.5" width="131" height="56"/>
+                </g>
+                <path class="netmap-router" d="M496.5 40V138"/>
+                <g class="netmap-text">
+                    <text x="66" y="77">Tu móvil</text>
+                    <text class="netmap-note" x="66" y="97">iPhone</text>
+                    <text x="226" y="77">Control de acceso</text>
+                    <text class="netmap-note" x="226" y="97">Cloudflare Access</text>
+                    <text x="386" y="77">Conexión cifrada</text>
+                    <text class="netmap-note" x="386" y="97">Cloudflare Tunnel</text>
+                    <text x="606" y="77">Servidor privado</text>
+                    <text class="netmap-note" x="606" y="97">FastAPI + SQLite</text>
+                    <text x="496" y="14">Router</text>
+                    <text class="netmap-note" x="496" y="32">sin puertos abiertos</text>
+                    <text class="netmap-note" x="496" y="156">conexión iniciada por el servidor</text>
+                </g>
+              </svg>
+              <svg class="netmap-vertical" viewBox="0 0 272 341" role="img" aria-label="Tu móvil pasa por el control de acceso y por una conexión cifrada hasta el servidor privado. El servidor inicia esa conexión, así que el router no tiene puertos abiertos.">
+                <g class="netmap-flow">
+                    <path d="M28.5 53V80M24.5 76l4 4 4-4M28.5 133V160M24.5 156l4 4 4-4M28.5 213V288M24.5 284l4 4 4-4M199.5 314.5H236.5V186.5H200M204 182.5l-4 4 4 4"/>
+                    <rect x="0.5" y="0.5" width="199" height="52"/>
+                    <rect x="0.5" y="80.5" width="199" height="52"/>
+                    <rect x="0.5" y="160.5" width="199" height="52"/>
+                    <rect x="0.5" y="288.5" width="199" height="52"/>
+                </g>
+                <path class="netmap-router" d="M0 250.5H272"/>
+                <g class="netmap-text">
+                    <text x="100" y="23">Tu móvil</text>
+                    <text class="netmap-note" x="100" y="41">iPhone</text>
+                    <text x="100" y="103">Control de acceso</text>
+                    <text class="netmap-note" x="100" y="121">Cloudflare Access</text>
+                    <text x="100" y="183">Conexión cifrada</text>
+                    <text class="netmap-note" x="100" y="201">Cloudflare Tunnel</text>
+                    <text x="100" y="311">Servidor privado</text>
+                    <text class="netmap-note" x="100" y="329">FastAPI + SQLite</text>
+                    <text class="netmap-note netmap-start" x="44" y="242">Router, sin puertos abiertos</text>
+                    <text class="netmap-note netmap-end" x="228" y="270">la inicia el servidor</text>
+                </g>
+              </svg>
+          </figure>
+          <details class="project-more">
+            <summary>
+              <span class="project-toggle"><span class="when-closed">Ver detalles</span><span class="when-open">Ocultar detalles</span><svg class="chevron" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4"/></svg></span>
+            </summary>
+            <div class="project-details">
+              <dl>
+                <div><dt>Arquitectura</dt><dd>PWA con FastAPI y SQLite en Docker, integrada con atajos de iOS. Cloudflare Tunnel la publica mediante una conexión saliente.</dd></div>
+                <div><dt>Qué resuelve</dt><dd>Llegar a un servicio privado desde Internet sin abrir puertos en el router. Cloudflare Access valida la identidad antes de que la petición llegue al servidor.</dd></div>
+              </dl>
+            </div>
+          </details>
+        </li>
         <li class="project">
           <details>
             <summary>
-              <span class="mono muted project-index" aria-hidden="true">01</span>
+              <span class="mono muted project-index" aria-hidden="true">02</span>
               <h3>Infraestructura DNS y web autoalojada</h3>
               <span class="mono project-meta">
                 <span class="muted">2026</span>
@@ -109,50 +181,6 @@
       - ./web:/usr/local/apache2/htdocs:ro
       - ./certs:/usr/local/apache2/conf/certs:ro
     restart: unless-stopped</code></pre>
-              </figure>
-            </div>
-          </details>
-        </li>
-        <li class="project">
-          <details>
-            <summary>
-              <span class="mono muted project-index" aria-hidden="true">02</span>
-              <h3>Asistente personal y PWA privada</h3>
-              <span class="mono project-meta">
-                <span class="muted">2026</span>
-                <span class="status is-active">En curso</span>
-              </span>
-              <span class="project-body">
-                <span class="project-text">Un asistente propio que uso desde el móvil, cerrado a cualquiera que no tenga permiso.</span>
-                <span class="mono muted project-stack">FastAPI, SQLite, Docker, Cloudflare Tunnel</span>
-                <span class="project-toggle"><span class="when-closed">Ver detalles</span><span class="when-open">Ocultar detalles</span><svg class="chevron" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4"/></svg></span>
-              </span>
-            </summary>
-            <div class="project-details">
-              <dl>
-                <div><dt>Arquitectura</dt><dd>PWA con FastAPI y SQLite en Docker, integrada con atajos de iOS. Cloudflare Tunnel la publica mediante una conexión saliente.</dd></div>
-                <div><dt>Qué resuelve</dt><dd>Llegar a un servicio privado desde Internet sin abrir puertos en el router. Cloudflare Access valida la identidad antes de que la petición llegue al servidor.</dd></div>
-              </dl>
-              <figure class="diagram">
-                <svg viewBox="65 0 330 288" role="img" aria-label="Tu móvil pasa por el control de acceso y por una conexión cifrada hasta llegar al servidor privado">
-                  <g class="diagram-line">
-                    <path d="M165 53V78M161 74l4 4 4-4M165 131V156M161 152l4 4 4-4M165 209V234M161 230l4 4 4-4"/>
-                    <rect x="65.5" y="0.5" width="199" height="52"/>
-                    <rect x="65.5" y="78.5" width="199" height="52"/>
-                    <rect x="65.5" y="156.5" width="199" height="52"/>
-                    <rect x="65.5" y="234.5" width="199" height="52"/>
-                  </g>
-                  <g class="diagram-text">
-                    <text x="165" y="23">Tu móvil</text>
-                    <text class="diagram-note" x="165" y="41">iPhone</text>
-                    <text x="165" y="101">Control de acceso</text>
-                    <text class="diagram-note" x="165" y="119">Cloudflare Access</text>
-                    <text x="165" y="179">Conexión cifrada</text>
-                    <text class="diagram-note" x="165" y="197">Cloudflare Tunnel</text>
-                    <text x="165" y="257">Servidor privado</text>
-                    <text class="diagram-note" x="165" y="275">FastAPI + SQLite</text>
-                  </g>
-                </svg>
               </figure>
             </div>
           </details>
