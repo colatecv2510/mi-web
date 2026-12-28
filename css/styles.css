@@ -100,7 +100,7 @@ a:hover .arrow { transform: translate(2px, -2px); }
 .project:not(.project-featured) { scroll-margin-top: 0; } /* ya trae su propio aire arriba */
 
 /* Destacado */
-.project-featured { margin-bottom: var(--space-5); }
+.project-featured { margin-bottom: var(--space-3); }
 .project-featured h3 { font-size: var(--text-featured); }
 .project-head { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--space-2) var(--space-4); align-items: baseline; }
 .project-head h3, .project-stack { grid-column: 1 / -1; }
@@ -117,6 +117,7 @@ a:hover .arrow { transform: translate(2px, -2px); }
   align-items: baseline;
   padding-block: var(--space-4);
 }
+.project:last-child details:not([open]) summary { padding-bottom: 0; } /* el aire lo pone la sección siguiente */
 .project:not(.project-featured) h3 { font-size: var(--text-project); }
 .project summary > .project-text { grid-column: 1; max-width: 38rem; font-size: var(--text-lg); }
 .project summary > .project-text + .project-toggle { grid-column: 2; justify-self: end; }
@@ -170,7 +171,7 @@ summary:hover h3, summary:focus-visible h3, summary:hover .project-toggle { colo
 
 /* Diagrama de red del destacado: horizontal si caben 640px, vertical si no.
    El horizontal va en porcentajes: se ensancha sin agrandar letra ni trazo. */
-.netmap { container-type: inline-size; padding: var(--space-5) 0 var(--space-4); }
+.netmap { container-type: inline-size; padding: var(--space-4) 0 var(--space-3); }
 .netmap svg { overflow: visible; }
 .netmap-horizontal { display: none; width: 100%; height: 14rem; }
 .netmap-vertical { display: block; width: 100%; max-width: 22rem; height: auto; }
@@ -200,7 +201,7 @@ summary:hover h3, summary:focus-visible h3, summary:hover .project-toggle { colo
 .applied a { display: inline-block; padding-block: 0.125rem; color: var(--color-accent); }
 
 /* Contacto: franja en acento */
-.contact { margin-top: var(--space-6); padding-block: var(--space-5); background: var(--color-accent); color: var(--color-bg); }
+.contact { margin-top: var(--space-6); padding-block: var(--space-4); background: var(--color-accent); color: var(--color-bg); }
 .contact .wrap { container-type: inline-size; display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: var(--space-4); align-items: baseline; }
 .contact .section-title, .contact-mail { grid-column: 1 / -1; }
 .contact .section-title { margin-bottom: var(--space-1); color: inherit; }
@@ -249,7 +250,7 @@ a:hover .arrow-back { transform: translateX(-2px); }
 
 @media (max-width: 899.98px) {
   .section { padding-top: var(--space-5); }
-  .contact { margin-top: var(--space-5); padding-block: var(--space-4); }
+  .contact { margin-top: var(--space-5); }
   .tool-groups { display: block; }
   .tool-group + .tool-group { margin-top: var(--space-4); }
 }

@@ -1,4 +1,4 @@
-// Al llegar a un proyecto desde un enlace (#dns, #asistente...), lo abre.
+// Al llegar a un proyecto desde un enlace (#dns, #active-directory...), lo abre.
 function openProject(hash) {
   const target = hash.length > 1 && document.getElementById(hash.slice(1));
   const details = target && target.matches(".project") && target.querySelector("details");

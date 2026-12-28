@@ -32,7 +32,7 @@
   --space-3: 1.5rem;
   --space-4: 2.5rem;
   --space-5: 4rem;
-  --space-6: 7rem; /* aire entre secciones */
+  --space-6: 4.5rem; /* aire entre secciones */
   --page-width: 1120px;
   --gutter: 1.5rem;
   --photo-width: clamp(10rem, 20vw, 16rem);

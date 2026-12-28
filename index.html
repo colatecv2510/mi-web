@@ -21,9 +21,9 @@
   <link rel="preload" href="/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
   <meta name="theme-color" content="#161616">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-  <link rel="stylesheet" href="/css/tokens.css">
-  <link rel="stylesheet" href="/css/styles.css">
-  <script src="/js/main.js" defer></script>
+  <link rel="stylesheet" href="/css/tokens.css?v=20261229">
+  <link rel="stylesheet" href="/css/styles.css?v=20261229">
+  <script src="/js/main.js?v=20261229" defer></script>
 </head>
 <body>
 <svg width="0" height="0" class="sprite" aria-hidden="true">
@@ -59,88 +59,19 @@
     <section class="section wrap" id="proyectos" aria-labelledby="t-proyectos">
       <h2 class="section-title" id="t-proyectos">Proyectos</h2>
       <ol>
-        <li class="project project-featured" id="asistente">
+        <li class="project project-featured" id="vigilante">
           <div class="project-head">
-            <h3>Mi asistente personal y privado</h3>
-            <p class="project-text">Lo uso desde el móvil y está cerrado a cualquiera que no tenga permiso.</p>
-            <p class="project-meta">2026, en curso</p>
-            <p class="project-stack">FastAPI, SQLite, Docker, Cloudflare Tunnel</p>
+            <h3>Un vigilante para esta web</h3>
+            <p class="project-text">Me avisará en el móvil si esta página deja de funcionar.</p>
+            <p class="project-meta">Próximamente</p>
           </div>
-          <figure class="netmap">
-            <svg class="netmap-horizontal" role="img" aria-label="Tu móvil pasa por el control de acceso y por una conexión cifrada hasta el servidor privado. El servidor inicia esa conexión, así que el router no tiene puertos abiertos.">
-              <g class="netmap-flow">
-                <line x1="14.5%" y1="104" x2="19%" y2="104"/>
-                <svg x="19%" y="104"><path d="M-5-5 0 0-5 5"/></svg>
-                <line x1="40.5%" y1="104" x2="45%" y2="104"/>
-                <svg x="45%" y="104"><path d="M-5-5 0 0-5 5"/></svg>
-                <line x1="66.5%" y1="104" x2="78.5%" y2="104"/>
-                <svg x="78.5%" y="104"><path d="M-5-5 0 0-5 5"/></svg>
-                <line x1="89.25%" y1="152" x2="89.25%" y2="176"/>
-                <line x1="89.25%" y1="176" x2="55.75%" y2="176"/>
-                <line x1="55.75%" y1="176" x2="55.75%" y2="153"/>
-                <svg x="55.75%" y="153"><path d="M-5 5 0 0 5 5"/></svg>
-                <rect x="0%" y="56" width="14.5%" height="96"/>
-                <rect x="19%" y="56" width="21.5%" height="96"/>
-                <rect x="45%" y="56" width="21.5%" height="96"/>
-                <rect x="78.5%" y="56" width="21.5%" height="96"/>
-              </g>
-              <line class="netmap-router" x1="72.5%" y1="44" x2="72.5%" y2="192"/>
-              <g class="netmap-text">
-                <text x="7.25%" y="100">Tu móvil</text>
-                <text class="netmap-note" x="7.25%" y="126">iPhone</text>
-                <text x="29.75%" y="100">Control de acceso</text>
-                <text class="netmap-note" x="29.75%" y="126">Cloudflare Access</text>
-                <text x="55.75%" y="100">Conexión cifrada</text>
-                <text class="netmap-note" x="55.75%" y="126">Cloudflare Tunnel</text>
-                <text x="89.25%" y="100">Servidor privado</text>
-                <text class="netmap-note" x="89.25%" y="126">FastAPI + SQLite</text>
-                <text x="72.5%" y="16">Router</text>
-                <text class="netmap-note" x="72.5%" y="36">sin puertos abiertos</text>
-                <text class="netmap-note" x="72.5%" y="214">conexión iniciada por el servidor</text>
-              </g>
-            </svg>
-            <svg class="netmap-vertical" viewBox="0 0 272 341" role="img" aria-label="Tu móvil pasa por el control de acceso y por una conexión cifrada hasta el servidor privado. El servidor inicia esa conexión, así que el router no tiene puertos abiertos.">
-              <g class="netmap-flow">
-                <path d="M28.5 53V80M24.5 76l4 4 4-4M28.5 133V160M24.5 156l4 4 4-4M28.5 213V288M24.5 284l4 4 4-4M199.5 314.5H236.5V186.5H200M204 182.5l-4 4 4 4"/>
-                <rect x="0.5" y="0.5" width="199" height="52"/>
-                <rect x="0.5" y="80.5" width="199" height="52"/>
-                <rect x="0.5" y="160.5" width="199" height="52"/>
-                <rect x="0.5" y="288.5" width="199" height="52"/>
-              </g>
-              <path class="netmap-router" d="M0 250.5H272"/>
-              <g class="netmap-text">
-                <text x="100" y="23">Tu móvil</text>
-                <text class="netmap-note" x="100" y="41">iPhone</text>
-                <text x="100" y="103">Control de acceso</text>
-                <text class="netmap-note" x="100" y="121">Cloudflare Access</text>
-                <text x="100" y="183">Conexión cifrada</text>
-                <text class="netmap-note" x="100" y="201">Cloudflare Tunnel</text>
-                <text x="100" y="311">Servidor privado</text>
-                <text class="netmap-note" x="100" y="329">FastAPI + SQLite</text>
-                <text class="netmap-note netmap-start" x="44" y="242">Router, sin puertos abiertos</text>
-                <text class="netmap-note netmap-end" x="228" y="270">la inicia el servidor</text>
-              </g>
-            </svg>
-          </figure>
-          <details class="project-more">
-            <summary>
-              <span class="project-toggle"><span class="when-closed">Ver detalles</span><span class="when-open">Ocultar detalles</span><svg class="chevron" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4"/></svg></span>
-            </summary>
-            <div class="project-details">
-              <dl>
-                <div><dt>Problema</dt><dd>Llegar a un servicio privado desde Internet sin abrir puertos en el router.</dd></div>
-                <div><dt>Solución</dt><dd>Cloudflare Tunnel lo publica mediante una conexión saliente y Cloudflare Access valida la identidad antes de que la petición llegue al servidor.</dd></div>
-                <div><dt>Arquitectura</dt><dd>PWA con FastAPI y SQLite en Docker, integrada con atajos de iOS.</dd></div>
-              </dl>
-            </div>
-          </details>
         </li>
         <li class="project" id="dns">
           <details>
             <summary>
-              <h3>Mi web, servida desde casa</h3>
+              <h3>Un servidor web con mi propio dominio</h3>
               <span class="project-meta">2026, completado</span>
-              <span class="project-text">Mantuvo mi web y mis servicios accesibles desde mi propio dominio, aunque mi conexión a Internet cambiara de dirección.</span>
+              <span class="project-text">Práctica de clase: un servidor al que se entra por su IP o escribiendo el nombre del dominio.</span>
               <span class="project-toggle"><span class="when-closed">Ver detalles</span><span class="when-open">Ocultar detalles</span><svg class="chevron" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4"/></svg></span>
             </summary>
             <div class="project-details">
@@ -180,7 +111,7 @@
             <summary>
               <h3>Una red de oficina en pequeño</h3>
               <span class="project-meta">2026, completado</span>
-              <span class="project-text">Un laboratorio para gestionar usuarios, equipos y permisos desde un solo lugar.</span>
+              <span class="project-text">Práctica de clase: una red para gestionar usuarios, equipos y permisos desde un solo lugar.</span>
               <span class="project-toggle"><span class="when-closed">Ver detalles</span><span class="when-open">Ocultar detalles</span><svg class="chevron" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4"/></svg></span>
             </summary>
             <div class="project-details">
@@ -249,7 +180,7 @@
           <div class="applied">
             <p>Aplicado en</p>
             <ul>
-              <li><a href="#dns">Mi web desde casa</a></li>
+              <li><a href="#dns">Servidor web</a></li>
               <li><a href="#active-directory">Red de oficina</a></li>
             </ul>
           </div>
@@ -264,25 +195,21 @@
           <div class="applied">
             <p>Aplicado en</p>
             <ul>
-              <li><a href="#asistente">Asistente personal</a></li>
-              <li><a href="#dns">Mi web desde casa</a></li>
+              <li><a href="#dns">Servidor web</a></li>
               <li><a href="#nicocasado">Esta web</a></li>
             </ul>
           </div>
         </div>
         <div class="tool-group">
-          <h3>Desarrollo y datos</h3>
+          <h3>Desarrollo</h3>
           <ul class="tools">
             <li>Bash</li>
-            <li>FastAPI</li>
-            <li>SQLite</li>
             <li>HTML/CSS</li>
           </ul>
           <div class="applied">
             <p>Aplicado en</p>
             <ul>
-              <li><a href="#asistente">Asistente personal</a></li>
-              <li><a href="#dns">Mi web desde casa</a></li>
+              <li><a href="#dns">Servidor web</a></li>
               <li><a href="#nicocasado">Esta web</a></li>
             </ul>
           </div>
