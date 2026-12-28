@@ -14,7 +14,7 @@
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Nicolás Casado. Estudiante de 2º de ASIR. Sistemas y redes.">
+  <meta property="og:image:alt" content="Retrato de Nicolás Casado. Estudiante de 2º de ASIR en Granada. Busco prácticas de sistemas o ciberseguridad.">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://nicocasado.com/">
   <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -31,70 +31,72 @@
 </svg>
 <a class="skip-link" href="#contenido">Saltar al contenido</a>
 
-<div class="layout">
-  <header class="sidebar">
-    <div class="profile">
-      <h1 class="name">Nicolás Casado</h1>
-      <p>Estudiante de 2º de ASIR</p>
-      <p class="muted"><span class="mono">2025–2027</span>, en curso</p>
-      <p class="bio">Me gusta montar lo que hay detrás de una web o una red: servidores, dominios y accesos seguros. Busco prácticas de sistemas o ciberseguridad.</p>
-      <div class="facts mono">
-        <p class="status is-active">Disponible · prácticas 2027</p>
-        <dl>
-          <div><dt>Ubicación</dt><dd>Granada, ES</dd></div>
-          <div><dt>Actualizado</dt><dd><time datetime="2026-12">dic 2026</time></dd></div>
-        </dl>
+<nav class="nav wrap" aria-label="Secciones">
+  <ul>
+    <li><a href="#proyectos">Proyectos</a></li>
+    <li><a href="#herramientas">Herramientas</a></li>
+    <li><a href="#contacto">Contacto</a></li>
+  </ul>
+</nav>
+
+<header class="hero wrap">
+  <h1 class="name"><span>Nicolás</span> <span>Casado</span></h1>
+  <img class="portrait" src="/img/nicolas-casado-retrato.webp" width="1200" height="1500" alt="Nicolás Casado" fetchpriority="high">
+  <div class="hero-text">
+    <p class="bio">Me gusta montar lo que hay detrás de una web o una red: servidores, dominios y accesos seguros. Busco prácticas de sistemas o ciberseguridad.</p>
+    <p class="availability">Estudiante de 2º de ASIR, 2025–2027. Disponible para prácticas en 2027. Granada.</p>
+    <div class="hero-actions">
+      <a class="button" href="mailto:contacto@nicocasado.com?subject=Pr%C3%A1cticas%202027">Escríbeme</a>
+      <div class="contact-links">
+        <a href="https://www.linkedin.com/in/nico-casado-02a55b404/" target="_blank" rel="noopener noreferrer">LinkedIn<svg class="arrow" viewBox="0 0 10 10" aria-hidden="true"><use href="#arrow"/></svg><span class="visually-hidden"> (se abre en otra pestaña)</span></a>
+        <a href="https://github.com/colatecv2510" target="_blank" rel="noopener noreferrer">GitHub<svg class="arrow" viewBox="0 0 10 10" aria-hidden="true"><use href="#arrow"/></svg><span class="visually-hidden"> (se abre en otra pestaña)</span></a>
       </div>
     </div>
+  </div>
+</header>
 
-    <nav class="nav" aria-label="Secciones">
-      <ul>
-        <li><a href="#proyectos">Proyectos</a></li>
-        <li><a href="#herramientas">Herramientas</a></li>
-        <li><a href="#contacto">Contacto</a></li>
-      </ul>
-    </nav>
-  </header>
-
-  <main class="content" id="contenido">
-    <section class="section" id="proyectos" aria-labelledby="t-proyectos">
+<main id="contenido">
+    <section class="section wrap" id="proyectos" aria-labelledby="t-proyectos">
       <h2 class="section-title" id="t-proyectos">Proyectos</h2>
       <ol>
-        <li class="project project-featured">
+        <li class="project project-featured" id="asistente">
           <div class="project-head">
-            <span class="mono muted project-index" aria-hidden="true">01</span>
-            <h3>Asistente personal y PWA privada</h3>
-            <span class="mono project-meta">
-              <span class="muted">2026</span>
-              <span class="status is-active">En curso</span>
-            </span>
-            <div class="project-body">
-              <p class="project-text">Un asistente propio que uso desde el móvil, cerrado a cualquiera que no tenga permiso.</p>
-              <p class="mono muted project-stack">FastAPI, SQLite, Docker, Cloudflare Tunnel</p>
-            </div>
+            <h3>Mi asistente personal y privado</h3>
+            <p class="project-text">Lo uso desde el móvil y está cerrado a cualquiera que no tenga permiso.</p>
+            <p class="project-meta">2026, en curso</p>
+            <p class="project-stack">FastAPI, SQLite, Docker, Cloudflare Tunnel</p>
           </div>
           <figure class="netmap">
-            <svg class="netmap-horizontal" viewBox="0 0 672 164" role="img" aria-label="Tu móvil pasa por el control de acceso y por una conexión cifrada hasta el servidor privado. El servidor inicia esa conexión, así que el router no tiene puertos abiertos.">
+            <svg class="netmap-horizontal" role="img" aria-label="Tu móvil pasa por el control de acceso y por una conexión cifrada hasta el servidor privado. El servidor inicia esa conexión, así que el router no tiene puertos abiertos.">
               <g class="netmap-flow">
-                <path d="M104 80.5H132M128 76.5l4 4-4 4M276 80.5H303M299 76.5l4 4-4 4M447 80.5H528M524 76.5l4 4-4 4M600.5 108.5V124.5H375.5V109M371.5 113l4-4 4 4"/>
-                <rect x="0.5" y="52.5" width="103" height="56"/>
-                <rect x="132.5" y="52.5" width="143" height="56"/>
-                <rect x="303.5" y="52.5" width="143" height="56"/>
-                <rect x="528.5" y="52.5" width="143" height="56"/>
+                <line x1="14.5%" y1="104" x2="19%" y2="104"/>
+                <svg x="19%" y="104"><path d="M-5-5 0 0-5 5"/></svg>
+                <line x1="40.5%" y1="104" x2="45%" y2="104"/>
+                <svg x="45%" y="104"><path d="M-5-5 0 0-5 5"/></svg>
+                <line x1="66.5%" y1="104" x2="78.5%" y2="104"/>
+                <svg x="78.5%" y="104"><path d="M-5-5 0 0-5 5"/></svg>
+                <line x1="89.25%" y1="152" x2="89.25%" y2="176"/>
+                <line x1="89.25%" y1="176" x2="55.75%" y2="176"/>
+                <line x1="55.75%" y1="176" x2="55.75%" y2="153"/>
+                <svg x="55.75%" y="153"><path d="M-5 5 0 0 5 5"/></svg>
+                <rect x="0%" y="56" width="14.5%" height="96"/>
+                <rect x="19%" y="56" width="21.5%" height="96"/>
+                <rect x="45%" y="56" width="21.5%" height="96"/>
+                <rect x="78.5%" y="56" width="21.5%" height="96"/>
               </g>
-              <path class="netmap-router" d="M487.5 40V138"/>
+              <line class="netmap-router" x1="72.5%" y1="44" x2="72.5%" y2="192"/>
               <g class="netmap-text">
-                <text x="52" y="77">Tu móvil</text>
-                <text class="netmap-note" x="52" y="97">iPhone</text>
-                <text x="204" y="77">Control de acceso</text>
-                <text class="netmap-note" x="204" y="97">Cloudflare Access</text>
-                <text x="375" y="77">Conexión cifrada</text>
-                <text class="netmap-note" x="375" y="97">Cloudflare Tunnel</text>
-                <text x="600" y="77">Servidor privado</text>
-                <text class="netmap-note" x="600" y="97">FastAPI + SQLite</text>
-                <text x="487" y="14">Router</text>
-                <text class="netmap-note" x="487" y="32">sin puertos abiertos</text>
-                <text class="netmap-note" x="487" y="156">conexión iniciada por el servidor</text>
+                <text x="7.25%" y="100">Tu móvil</text>
+                <text class="netmap-note" x="7.25%" y="126">iPhone</text>
+                <text x="29.75%" y="100">Control de acceso</text>
+                <text class="netmap-note" x="29.75%" y="126">Cloudflare Access</text>
+                <text x="55.75%" y="100">Conexión cifrada</text>
+                <text class="netmap-note" x="55.75%" y="126">Cloudflare Tunnel</text>
+                <text x="89.25%" y="100">Servidor privado</text>
+                <text class="netmap-note" x="89.25%" y="126">FastAPI + SQLite</text>
+                <text x="72.5%" y="16">Router</text>
+                <text class="netmap-note" x="72.5%" y="36">sin puertos abiertos</text>
+                <text class="netmap-note" x="72.5%" y="214">conexión iniciada por el servidor</text>
               </g>
             </svg>
             <svg class="netmap-vertical" viewBox="0 0 272 341" role="img" aria-label="Tu móvil pasa por el control de acceso y por una conexión cifrada hasta el servidor privado. El servidor inicia esa conexión, así que el router no tiene puertos abiertos.">
@@ -126,29 +128,27 @@
             </summary>
             <div class="project-details">
               <dl>
-                <div><dt>Arquitectura</dt><dd>PWA con FastAPI y SQLite en Docker, integrada con atajos de iOS. Cloudflare Tunnel la publica mediante una conexión saliente.</dd></div>
-                <div><dt>Qué resuelve</dt><dd>Llegar a un servicio privado desde Internet sin abrir puertos en el router. Cloudflare Access valida la identidad antes de que la petición llegue al servidor.</dd></div>
+                <div><dt>Problema</dt><dd>Llegar a un servicio privado desde Internet sin abrir puertos en el router.</dd></div>
+                <div><dt>Solución</dt><dd>Cloudflare Tunnel lo publica mediante una conexión saliente y Cloudflare Access valida la identidad antes de que la petición llegue al servidor.</dd></div>
+                <div><dt>Arquitectura</dt><dd>PWA con FastAPI y SQLite en Docker, integrada con atajos de iOS.</dd></div>
               </dl>
             </div>
           </details>
         </li>
-        <li class="project">
+        <li class="project" id="dns">
           <details>
             <summary>
-              <span class="mono muted project-index" aria-hidden="true">02</span>
-              <h3>Infraestructura DNS y web autoalojada</h3>
-              <span class="mono project-meta">
-                <span class="muted">2026</span>
-                <span class="status">Completado</span>
-              </span>
+              <h3>Mi web, servida desde casa</h3>
+              <span class="project-meta">2026, completado</span>
               <span class="project-text">Mantuvo mi web y mis servicios accesibles desde mi propio dominio, aunque mi conexión a Internet cambiara de dirección.</span>
-              <svg class="chevron" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4"/></svg>
+              <span class="project-toggle"><span class="when-closed">Ver detalles</span><span class="when-open">Ocultar detalles</span><svg class="chevron" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4"/></svg></span>
             </summary>
             <div class="project-details">
               <dl>
-                <div><dt>Tecnologías</dt><dd class="mono muted">Docker, Ubuntu, BIND9, Apache, Bash</dd></div>
+                <div><dt>Tecnologías</dt><dd>Docker, Ubuntu, BIND9, Apache, Bash</dd></div>
+                <div><dt>Problema</dt><dd>Si la IP pública cambia, el dominio deja de apuntar al servidor.</dd></div>
+                <div><dt>Solución</dt><dd>La actualización DDNS corrige el registro con la API de IONOS, sin hacerlo a mano.</dd></div>
                 <div><dt>Arquitectura</dt><dd>BIND9 y Apache con SSL corren en Docker sobre Ubuntu. El router redirige hacia ellos los puertos necesarios.</dd></div>
-                <div><dt>Qué resuelve</dt><dd>Si la IP pública cambia, el dominio deja de apuntar al servidor. La actualización DDNS corrige el registro con la API de IONOS, sin hacerlo a mano.</dd></div>
               </dl>
               <figure class="code">
                 <figcaption>Ejemplo simplificado de <span class="mono">docker-compose.yml</span></figcaption>
@@ -175,42 +175,34 @@
             </div>
           </details>
         </li>
-        <li class="project">
+        <li class="project" id="active-directory">
           <details>
             <summary>
-              <span class="mono muted project-index" aria-hidden="true">03</span>
-              <h3>Entorno Active Directory de laboratorio</h3>
-              <span class="mono project-meta">
-                <span class="muted">2026</span>
-                <span class="status">Completado</span>
-              </span>
-              <span class="project-text">Una red de oficina en pequeño, para gestionar usuarios, equipos y permisos desde un solo lugar.</span>
-              <svg class="chevron" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4"/></svg>
+              <h3>Una red de oficina en pequeño</h3>
+              <span class="project-meta">2026, completado</span>
+              <span class="project-text">Un laboratorio para gestionar usuarios, equipos y permisos desde un solo lugar.</span>
+              <span class="project-toggle"><span class="when-closed">Ver detalles</span><span class="when-open">Ocultar detalles</span><svg class="chevron" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4"/></svg></span>
             </summary>
             <div class="project-details">
               <dl>
-                <div><dt>Tecnologías</dt><dd class="mono muted">Windows Server, Active Directory, GPO, NTFS</dd></div>
+                <div><dt>Tecnologías</dt><dd>Windows Server, Active Directory, GPO, NTFS</dd></div>
                 <div><dt>Arquitectura</dt><dd>Windows Server 2022 como controlador de dominio. Las unidades organizativas agrupan usuarios y equipos, y las GPO aplican la configuración.</dd></div>
                 <div><dt>Qué resuelve</dt><dd>Cada usuario conserva su entorno al cambiar de equipo gracias a los perfiles móviles. Los permisos NTFS limitan quién entra en cada carpeta compartida.</dd></div>
               </dl>
             </div>
           </details>
         </li>
-        <li class="project">
+        <li class="project" id="nicocasado">
           <details>
             <summary>
-              <span class="mono muted project-index" aria-hidden="true">04</span>
-              <h3>Arquitectura nicocasado.com</h3>
-              <span class="mono project-meta">
-                <span class="muted">2026</span>
-                <span class="status">Completado</span>
-              </span>
+              <h3>Cómo funciona esta web</h3>
+              <span class="project-meta">2026, completado</span>
               <span class="project-text">Un solo dominio para mi web y mi página de GitHub, separadas para poder cambiar una sin tocar la otra.</span>
-              <svg class="chevron" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4"/></svg>
+              <span class="project-toggle"><span class="when-closed">Ver detalles</span><span class="when-open">Ocultar detalles</span><svg class="chevron" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4"/></svg></span>
             </summary>
             <div class="project-details">
               <dl>
-                <div><dt>Tecnologías</dt><dd class="mono muted">Cloudflare, DNS, GitHub Pages, HTML/CSS</dd></div>
+                <div><dt>Tecnologías</dt><dd>Cloudflare, DNS, GitHub Pages, HTML/CSS</dd></div>
                 <div><dt>Arquitectura</dt><dd>Dominio principal en Cloudflare Pages y un subdominio en GitHub Pages. HTML y CSS estáticos, sin framework ni compilación.</dd></div>
                 <div><dt>Qué resuelve</dt><dd>Un error al publicar un sitio no arrastra al otro, porque cada uno se despliega por separado.</dd></div>
               </dl>
@@ -242,48 +234,78 @@
       </ol>
     </section>
 
-    <section class="section" id="herramientas" aria-labelledby="t-herramientas">
+    <section class="section wrap" id="herramientas" aria-labelledby="t-herramientas">
       <h2 class="section-title" id="t-herramientas">Herramientas</h2>
-      <dl class="rows">
-        <div>
-          <dt>Sistemas y redes</dt>
-          <dd class="mono muted">Ubuntu, Windows Server, Active Directory, BIND9, Apache</dd>
+      <div class="tool-groups">
+        <div class="tool-group">
+          <h3>Sistemas y redes</h3>
+          <ul class="tools">
+            <li>Ubuntu</li>
+            <li>Windows Server</li>
+            <li>Active Directory</li>
+            <li>BIND9</li>
+            <li>Apache</li>
+          </ul>
+          <div class="applied">
+            <p>Aplicado en</p>
+            <ul>
+              <li><a href="#dns">Mi web desde casa</a></li>
+              <li><a href="#active-directory">Red de oficina</a></li>
+            </ul>
+          </div>
         </div>
-        <div>
-          <dt>Contenedores y despliegue</dt>
-          <dd class="mono muted">Docker, Cloudflare, GitHub Pages</dd>
+        <div class="tool-group">
+          <h3>Despliegue</h3>
+          <ul class="tools">
+            <li>Docker</li>
+            <li>Cloudflare</li>
+            <li>GitHub Pages</li>
+          </ul>
+          <div class="applied">
+            <p>Aplicado en</p>
+            <ul>
+              <li><a href="#asistente">Asistente personal</a></li>
+              <li><a href="#dns">Mi web desde casa</a></li>
+              <li><a href="#nicocasado">Esta web</a></li>
+            </ul>
+          </div>
         </div>
-        <div>
-          <dt>Desarrollo y datos</dt>
-          <dd class="mono muted">Bash, FastAPI, SQLite, HTML/CSS</dd>
+        <div class="tool-group">
+          <h3>Desarrollo y datos</h3>
+          <ul class="tools">
+            <li>Bash</li>
+            <li>FastAPI</li>
+            <li>SQLite</li>
+            <li>HTML/CSS</li>
+          </ul>
+          <div class="applied">
+            <p>Aplicado en</p>
+            <ul>
+              <li><a href="#asistente">Asistente personal</a></li>
+              <li><a href="#dns">Mi web desde casa</a></li>
+              <li><a href="#nicocasado">Esta web</a></li>
+            </ul>
+          </div>
         </div>
-      </dl>
+      </div>
     </section>
 
-    <section class="section" id="contacto" aria-labelledby="t-contacto">
-      <h2 class="section-title" id="t-contacto">Contacto</h2>
-      <dl class="rows">
-        <div>
-          <dt>Correo</dt>
-          <dd class="contact-mail">
-            <a href="mailto:colatecv2510@gmail.com">colatecv2510@gmail.com</a>
-            <button type="button" class="copy" data-copy="colatecv2510@gmail.com" aria-live="polite">Copiar</button>
-          </dd>
+    <section class="contact" id="contacto" aria-labelledby="t-contacto">
+      <div class="wrap">
+        <h2 class="section-title" id="t-contacto">Contacto</h2>
+        <p class="contact-mail"><a href="mailto:contacto@nicocasado.com">contacto@nicocasado.com</a></p>
+        <button type="button" class="copy" data-copy="contacto@nicocasado.com" aria-live="polite">Copiar</button>
+        <div class="contact-links">
+          <a href="https://www.linkedin.com/in/nico-casado-02a55b404/" target="_blank" rel="noopener noreferrer">LinkedIn<svg class="arrow" viewBox="0 0 10 10" aria-hidden="true"><use href="#arrow"/></svg><span class="visually-hidden"> (se abre en otra pestaña)</span></a>
+          <a href="https://github.com/colatecv2510" target="_blank" rel="noopener noreferrer">GitHub<svg class="arrow" viewBox="0 0 10 10" aria-hidden="true"><use href="#arrow"/></svg><span class="visually-hidden"> (se abre en otra pestaña)</span></a>
         </div>
-        <div>
-          <dt>Perfiles</dt>
-          <dd class="contact-links">
-            <a href="https://github.com/colatecv2510" target="_blank" rel="noopener noreferrer">GitHub<svg class="arrow" viewBox="0 0 10 10" aria-hidden="true"><use href="#arrow"/></svg><span class="visually-hidden"> (se abre en otra pestaña)</span></a>
-            <a href="https://www.linkedin.com/in/nico-casado-02a55b404/" target="_blank" rel="noopener noreferrer">LinkedIn<svg class="arrow" viewBox="0 0 10 10" aria-hidden="true"><use href="#arrow"/></svg><span class="visually-hidden"> (se abre en otra pestaña)</span></a>
-          </dd>
-        </div>
-      </dl>
+      </div>
     </section>
-  </main>
+</main>
 
-  <footer class="footer">
-    <p>© <span class="mono">2026</span> Nicolás Casado</p>
-  </footer>
-</div>
+<footer class="footer wrap">
+  <p>© 2026 Nicolás Casado</p>
+  <p>Actualizado en <time datetime="2026-12">diciembre de 2026</time></p>
+</footer>
 </body>
 </html>
