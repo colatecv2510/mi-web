@@ -10,7 +10,12 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://nicocasado.com/">
   <meta property="og:locale" content="es_ES">
-  <meta name="twitter:card" content="summary">
+  <meta property="og:image" content="https://nicocasado.com/compartir.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Nicolás Casado. Estudiante de 2º de ASIR. Sistemas y redes.">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://nicocasado.com/">
   <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
   <meta name="theme-color" content="#161616">
@@ -185,18 +190,18 @@
                 <span class="status">Completado</span>
               </span>
               <span class="project-body">
-                <span class="project-text">Un solo dominio para mi web y mis otros sitios, separados para poder cambiar uno sin tocar el resto.</span>
+                <span class="project-text">Un solo dominio para mi web y mi página de GitHub, separadas para poder cambiar una sin tocar la otra.</span>
                 <span class="mono muted project-stack">Cloudflare, DNS, GitHub Pages, HTML/CSS</span>
                 <span class="project-toggle"><span class="when-closed">Ver detalles</span><span class="when-open">Ocultar detalles</span><svg class="chevron" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4"/></svg></span>
               </span>
             </summary>
             <div class="project-details">
               <dl>
-                <div><dt>Arquitectura</dt><dd>Dominio principal en Cloudflare Pages y subdominios delegados en GitHub Pages. HTML y CSS estáticos, sin framework ni compilación.</dd></div>
-                <div><dt>Qué resuelve</dt><dd>Un error al publicar un sitio no arrastra a los demás, porque cada uno se despliega por separado.</dd></div>
+                <div><dt>Arquitectura</dt><dd>Dominio principal en Cloudflare Pages y un subdominio en GitHub Pages. HTML y CSS estáticos, sin framework ni compilación.</dd></div>
+                <div><dt>Qué resuelve</dt><dd>Un error al publicar un sitio no arrastra al otro, porque cada uno se despliega por separado.</dd></div>
               </dl>
               <figure class="diagram">
-                <svg viewBox="0 0 330 232" role="img" aria-label="Tu navegador pregunta al DNS, que lo dirige a la web principal en Cloudflare Pages o a los otros sitios en GitHub Pages">
+                <svg viewBox="0 0 330 232" role="img" aria-label="Tu navegador pregunta al DNS, que lo dirige a la web principal en Cloudflare Pages o a la página de GitHub en GitHub Pages">
                   <g class="diagram-line">
                     <path d="M165 53V78M161 74l4 4 4-4M165 131V154M80 178V154H250V178M76 174l4 4 4-4M246 174l4 4 4-4"/>
                     <rect x="65.5" y="0.5" width="199" height="52"/>
@@ -211,7 +216,7 @@
                     <text class="diagram-note" x="165" y="119">DNS</text>
                     <text x="80" y="201">Web principal</text>
                     <text class="diagram-note" x="80" y="219">Cloudflare Pages</text>
-                    <text x="250" y="201">Otros sitios</text>
+                    <text x="250" y="201">Página de GitHub</text>
                     <text class="diagram-note" x="250" y="219">GitHub Pages</text>
                   </g>
                 </svg>
