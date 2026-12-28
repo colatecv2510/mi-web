@@ -1,15 +1,18 @@
-// Marca en la navegación la sección visible.
+// Marca en la navegación la sección que cruza la línea de lectura.
+// La línea baja de arriba a abajo de la ventana según avanza el desplazamiento,
+// para que las secciones cortas del final también tengan su turno.
 const links = [...document.querySelectorAll(".nav a")];
 const sections = links.map((link) => document.querySelector(link.hash));
 let chosen = -1; // sección pulsada en el menú, hasta que el usuario se desplace
 
 function markCurrent() {
-  const atEnd = window.scrollY > 0 && window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2;
+  const scrollable = document.documentElement.scrollHeight - window.innerHeight;
+  const progress = scrollable > 0 ? Math.min(Math.max(window.scrollY / scrollable, 0), 1) : 0;
+  const line = window.innerHeight * progress;
   let current = 0;
   sections.forEach((section, i) => {
-    if (section.getBoundingClientRect().top <= window.innerHeight * 0.35) current = i;
+    if (section.getBoundingClientRect().top <= line) current = i;
   });
-  if (atEnd) current = sections.length - 1;
   if (chosen >= 0) current = chosen;
   links.forEach((link, i) => {
     if (i === current) link.setAttribute("aria-current", "true");

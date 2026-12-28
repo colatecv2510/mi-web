@@ -84,9 +84,6 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .nav a[aria-current]::before { width: 2.5rem; border-color: var(--color-accent); opacity: 1; }
 .nav a:hover { color: var(--color-accent); }
 
-.links { padding-top: var(--space-3); border-top: var(--line); font-size: var(--text-sm); }
-.links a { display: inline-block; padding: 0.25rem 0; }
-
 .arrow { color: var(--color-accent); width: 0.6em; height: 0.6em; margin-left: 0.35em; transition: transform 0.15s; }
 a:hover .arrow { transform: translate(2px, -2px); }
 
@@ -132,7 +129,7 @@ a:hover .arrow { transform: translate(2px, -2px); }
 .project h3 { font-size: var(--text-lg); letter-spacing: -0.01em; }
 
 .project-meta { display: flex; gap: var(--space-2); }
-.status { min-width: 5.75rem; color: var(--color-text-muted); }
+.status { min-width: 6.25rem; color: var(--color-text-muted); }
 
 .status::before {
   content: "";
@@ -211,8 +208,8 @@ summary:hover .project-index, summary:focus-visible .project-index, summary:hove
 .diagram { padding: var(--space-3) 0 var(--space-2); border-top: var(--line); }
 .diagram svg { display: block; width: 100%; max-width: 380px; height: auto; }
 .diagram-line { fill: none; stroke: var(--color-text-muted); }
-.diagram-text { fill: var(--color-text); font-size: 13px; text-anchor: middle; }
-.diagram-text .diagram-note { fill: var(--color-text-muted); font-size: 12px; }
+.diagram-text { fill: var(--color-text); font-size: 14px; text-anchor: middle; }
+.diagram-text .diagram-note { fill: var(--color-text-muted); }
 .diagram figcaption { margin-top: var(--space-2); color: var(--color-text-muted); font-size: var(--text-sm); }
 
 /* Diagrama de red del destacado: horizontal si cabe, vertical si no */
@@ -240,9 +237,6 @@ summary:hover .project-index, summary:focus-visible .project-index, summary:hove
   padding: var(--space-2) 0;
   border-bottom: var(--line);
 }
-
-.section-intro { max-width: var(--text-width); padding: var(--space-3) 0; color: var(--color-text-body); }
-.section-intro + .rows { border-top: var(--line); }
 
 .contact-mail { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 var(--space-3); }
 .contact-links { display: flex; flex-wrap: wrap; gap: 0 var(--space-3); }
@@ -313,7 +307,6 @@ a:hover .arrow-back { transform: translateX(-2px); }
   .nav a { border-bottom: 1px solid transparent; }
   .nav a::before { content: none; }
   .nav a[aria-current] { border-bottom-color: var(--color-accent); }
-  .links { display: none; } /* ya están en Contacto */
   .facts { max-width: var(--facts-width); }
   .content { padding: var(--space-4) var(--space-3) 0; }
   .section { max-width: none; scroll-margin-top: var(--space-3); }
@@ -329,6 +322,7 @@ a:hover .arrow-back { transform: translateX(-2px); }
   .project summary > .project-text { grid-row: 3; }
   .project summary > .chevron { grid-column: 2; }
   .project-details { padding-left: 2.5rem; }
+  .diagram { margin-left: -2.5rem; } /* a todo el ancho de la fila */
   .project-details dl > div { grid-template-columns: 1fr; gap: 0.25rem; }
   .rows > div { grid-template-columns: 1fr; gap: 0.25rem; }
 }
@@ -344,7 +338,6 @@ a:hover .arrow-back { transform: translateX(-2px); }
   .layout { display: block; }
   .sidebar { position: static; display: block; height: auto; padding: 0 0 12pt; border: 0; }
   .nav, .skip-link, .copy, .arrow, .project summary > .chevron, .project-more > summary { display: none; }
-  .links { margin-top: 8pt; }
   .content { padding: 0; }
   .section { max-width: none; min-height: 0 !important; padding-bottom: 14pt; }
   .project { break-inside: avoid; }
