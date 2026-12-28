@@ -1,3 +1,8 @@
 .DS_Store
 Thumbs.db
 .playwright-mcp/
+.env
+.env.*
+*.pem
+*.key
+*.zip
