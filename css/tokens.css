@@ -12,13 +12,14 @@
 
   /* Tipografía */
   --font-sans: "Inter", system-ui, sans-serif;
+  --font-display: "Bricolage Grotesque", "Inter", system-ui, sans-serif; /* nombre y títulos */
   --font-mono: "JetBrains Mono", ui-monospace, monospace; /* fechas, estados, índices, stack, ficha y código */
   --text-sm: 0.875rem;
   --text-base: 1rem;
   --text-lg: 1.125rem;
   --text-featured: 1.3125rem; /* título del proyecto destacado, entre lg y xl */
   --text-xl: 1.5rem;
-  --text-display: 2.75rem;
+  --text-display: 3rem;
   --text-code: 6rem; /* número de la página 404 */
   --text-mono: 0.875rem;
   --text-mono-sm: 0.8125rem;

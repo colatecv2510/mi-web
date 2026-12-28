@@ -8,7 +8,7 @@ Portfolio de Nicolás Casado. Sitio estático en HTML, CSS y JavaScript, sin fra
 - `css/tokens.css`: colores, tipografía y medidas. `css/styles.css`: estilos.
 - `js/main.js`: sección activa en la navegación y copiar el correo.
 - `compartir.png`: imagen que sale al compartir el enlace (1200 × 630).
-- `fonts/`: Inter y JetBrains Mono, con sus licencias OFL.
+- `fonts/`: Bricolage Grotesque, Inter y JetBrains Mono, con sus licencias OFL.
 - `_headers` y `_redirects`: cabeceras y redirecciones de Cloudflare Pages.
 
 Las reglas de diseño están en `CLAUDE.md`.
