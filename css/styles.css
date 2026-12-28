@@ -120,9 +120,12 @@ a:hover .arrow { transform: translate(2px, -2px); }
   grid-template-columns: 2.5rem minmax(0, 1fr) auto;
   column-gap: var(--space-1);
   align-items: baseline;
-  padding: var(--space-3) 0;
   list-style: none;
 }
+
+.project:where(:not(.project-featured)) summary { padding: var(--space-2) 0; }
+.project summary > .project-text { grid-column: 2; grid-row: 2; max-width: var(--text-width); margin-top: var(--space-1); }
+.project summary > .chevron { grid-column: 3; grid-row: 2; justify-self: end; margin: 0; }
 
 .project summary { cursor: pointer; }
 .project summary::-webkit-details-marker { display: none; }
@@ -149,7 +152,7 @@ a:hover .arrow { transform: translate(2px, -2px); }
 .project-body > * { display: block; max-width: var(--text-width); }
 .project-text, .bio, .project-details dd { color: var(--color-text-body); }
 .project-stack { margin-top: var(--space-2); }
-.project-toggle { margin-top: var(--space-2); font-size: var(--text-sm); transition: color 0.15s; }
+.project-toggle { display: block; font-size: var(--text-sm); transition: color 0.15s; }
 .project-index { transition: color 0.15s; }
 summary:hover .project-index, summary:focus-visible .project-index, summary:hover .project-toggle { color: var(--color-accent); }
 .when-open, [open] .when-closed { display: none; }
@@ -171,20 +174,21 @@ summary:hover .project-index, summary:focus-visible .project-index, summary:hove
 
 /* Proyecto destacado */
 .project-featured h3 { font-size: var(--text-featured); }
-.project-head { padding-bottom: 0; }
+.project-head { padding-top: var(--space-3); }
 .project-more > summary { width: fit-content; margin-left: 3rem; padding: var(--space-1) 0 var(--space-3); list-style: none; }
-.project-more .project-toggle { display: block; margin-top: 0; }
 
 .project-details dl > div {
   display: grid;
   grid-template-columns: 7rem minmax(0, 1fr);
   gap: var(--space-2);
+  align-items: baseline;
   padding: var(--space-2) 0;
   border-top: var(--line);
 }
 
 .project-details dt { font-weight: 600; }
 .project-details dt, .project-details dd { font-size: var(--text-sm); }
+.project-details dd.mono { color: var(--color-text-muted); font-size: var(--text-mono); }
 .project-link { padding-top: var(--space-2); font-size: var(--text-sm); }
 .project-link a, .contact-mail a, .contact-links a { color: var(--color-accent); }
 .project-link a:hover, .contact-mail a:hover, .contact-links a:hover { text-decoration: underline; text-underline-offset: 4px; }
@@ -321,6 +325,9 @@ a:hover .arrow-back { transform: translateX(-2px); }
   .project:where(:not(.project-featured)) summary, .project-head { grid-template-columns: 2rem minmax(0, 1fr); }
   .project-more > summary { margin-left: 2.5rem; }
   .project-meta { grid-column: 2; margin-top: 0.25rem; }
+  .project summary > .project-meta { grid-row: 2; }
+  .project summary > .project-text { grid-row: 3; }
+  .project summary > .chevron { grid-column: 2; }
   .project-details { padding-left: 2.5rem; }
   .project-details dl > div { grid-template-columns: 1fr; gap: 0.25rem; }
   .rows > div { grid-template-columns: 1fr; gap: 0.25rem; }
@@ -336,7 +343,7 @@ a:hover .arrow-back { transform: translateX(-2px); }
   body { font-size: 10pt; }
   .layout { display: block; }
   .sidebar { position: static; display: block; height: auto; padding: 0 0 12pt; border: 0; }
-  .nav, .skip-link, .copy, .arrow, .project-body > .project-toggle, .project-more > summary { display: none; }
+  .nav, .skip-link, .copy, .arrow, .project summary > .chevron, .project-more > summary { display: none; }
   .links { margin-top: 8pt; }
   .content { padding: 0; }
   .section { max-width: none; min-height: 0 !important; padding-bottom: 14pt; }
